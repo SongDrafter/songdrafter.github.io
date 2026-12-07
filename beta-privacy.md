@@ -5,9 +5,9 @@ permalink: /beta-privacy/
 
 # SongDrafter Beta – Privacy Notice
 
-*Last updated: 23.11.2026*
+*Last updated: 07.12.2026*
 
-This notice explains what happens to your data when you apply for the SongDrafter beta and take part in it. It covers the beta application form, the TestFlight beta and the questionnaire at the end. The app itself is covered by the separate [SongDrafter Privacy Policy](/).
+This notice explains what happens to your data when you apply for the SongDrafter beta and take part in it. It covers the beta application form, the TestFlight beta and the questionnaire at the end. The app itself is covered by the separate [SongDrafter Privacy Policy](/privacy/).
 
 ## Who is responsible for your data
 
@@ -30,6 +30,9 @@ For any question about your data, or to use any of your rights below, write to s
 
 **During the beta, through Apple TestFlight:**
 Apple shares some information with us about testers, such as your email address (if you were invited by email), your device model and iOS version, crash reports, and any feedback or screenshots you send through TestFlight. Apple's own processing is covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
+**From the app, only if you allow it:**
+If you say yes when the app asks, SongDrafter sends anonymous usage statistics (which features are used, take lengths, headphone model family, timing values) to PostHog on its EU servers. They contain no audio, no names of drafts or tracks, and are not linked to your name, email or the form answers. Details, and how to turn it off, are in the [SongDrafter Privacy Policy](/privacy/).
 
 **From the end-of-beta questionnaire:**
 your answers about how SongDrafter worked for you.
