@@ -5,7 +5,7 @@ permalink: /beta-privacy/
 
 # SongDrafter Beta – Privacy Notice
 
-*Last updated: 07.12.2026*
+*Last updated: 10.12.2026*
 
 This notice explains what happens to your data when you apply for the SongDrafter beta and take part in it. It covers the beta application form, the TestFlight beta and the questionnaire at the end. The app itself is covered by the separate [SongDrafter Privacy Policy](/privacy/).
 
@@ -70,7 +70,7 @@ Some of these providers may process data outside the European Economic Area, for
 
 ## How long we keep it
 
-- **Form answers, questionnaire answers and messages:** until the beta ends and you've received the full version, and at most **[3] months** after the beta ends. Then we delete them.
+- **Form answers, questionnaire answers and messages:** until the beta ends and you've received the full version, and at most **3 months** after the beta ends. Then we delete them.
 - **TestFlight data:** Apple keeps beta builds and their data for up to 90 days per build.
 
 If you leave the beta earlier, we delete your data within 30 days, except what we need to keep for a legal reason.
