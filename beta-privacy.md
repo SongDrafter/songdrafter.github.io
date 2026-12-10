@@ -71,7 +71,7 @@ Some of these providers may process data outside the European Economic Area, for
 ## How long we keep it
 
 - **Form answers, questionnaire answers and messages:** until the beta ends and you've received the full version, and at most **3 months** after the beta ends. Then we delete them.
-- **TestFlight data:** Apple keeps beta builds and their data for up to 90 days per build.
+- **TestFlight data:** each beta build can be used for up to 90 days. Apple keeps beta feedback for one year, and may keep crash logs and usage data until bugs are resolved. See [TestFlight & Privacy](https://www.apple.com/legal/privacy/data/en/test-flight/).
 
 If you leave the beta earlier, we delete your data within 30 days, except what we need to keep for a legal reason.
 
